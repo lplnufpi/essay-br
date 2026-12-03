@@ -2,7 +2,7 @@
 
 This repository is an extended version of the Essay-BR corpus detailed [here](https://sol.sbc.org.br/index.php/dsw/article/view/17414).
 It contains essays written by high school Brazilian students. 
-These essays were graded by humans professionals following the criteria of the ENEM exam.
+These essays were graded by human professionals following the criteria of the ENEM exam.
 
 ## Reference
 
